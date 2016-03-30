@@ -1,0 +1,1 @@
+José Geraldo Gouvêa has generously provided a GitHub theme repository for ghostwriter [here](https://github.com/jggouvea/ghostwriter-themes).  You may download new themes here, or create your own and put in a pull request to add a new theme to the repository.
