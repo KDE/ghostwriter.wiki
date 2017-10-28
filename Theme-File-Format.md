@@ -27,7 +27,7 @@ Sets the basic window area. Valid settings are:
 * `imageAspect` - the method of handling the image
 * `imageUrl` - the image file name (if any).
 
-Note that the `imageUrl` should point to a file located within the theme's folder, alongside the `theme.cfg` file.
+Note that the `imageUrl` should point to a file located in the theme's folder, alongside the `theme.cfg` file.
 
 Valid `imageAspect` integer values are as follows:
 
@@ -39,19 +39,18 @@ Valid `imageAspect` integer values are as follows:
 * 5 - Zoom (zooms in on the image)
 
 Example with tiled image:
-~~~~~~~~~~
-  [Background]  
-  color=#cccccc  
-  imageAspect=1  
-  imageUrl=file.jpg  
-~~~~~~~~~
+
+    [Background]
+    color=#cccccc
+    imageAspect=1
+    imageUrl=file.jpg
+
 
 Example with no background image:
-~~~~~~~~~~
-  [Background]  
-  color=#cccccc  
-  imageAspect=0  
-~~~~~~~~~
+
+    [Background]  
+    color=#cccccc  
+    imageAspect=0  
 
 ## [Editor]
 
@@ -75,11 +74,11 @@ Valid `corners` integer values are as follows:
 
 Example:
 ~~~~~~~~~~~
-  aspect=0
-  backgroundColor=#ccc2af
-  backgroundOpacity=0
-  corners=0
-  spellingErrorColor=#ff1000
+    aspect=0
+    backgroundColor=#ccc2af
+    backgroundOpacity=0
+    corners=0
+    spellingErrorColor=#ff1000
 ~~~~~~~~~~~
   
 ## [HUD]
@@ -91,8 +90,8 @@ Sets the appearance for the floating Heads Up Display (HUD) sub-windows (for exa
 
 Example:
 ~~~~~~~~~
-  backgroundColor=#ccc2af
-  foregroundColor=#311c1c
+    backgroundColor=#ccc2af
+    foregroundColor=#311c1c
 ~~~~~~~~~~  
 
 ## [Markdown]
@@ -104,11 +103,10 @@ Sets the appearance of the text itself, within the editor area. The three obviou
 * `markupColor` - general markup color for Markdown
 
 Example:
-~~~~~~~~~~
-defaultTextColor=#4b2d19
-linkColor=#221093
-markupColor=#cd142b
-~~~~~~~~~
+
+    defaultTextColor=#4b2d19
+    linkColor=#221093
+    markupColor=#cd142b
 
 ----
 
